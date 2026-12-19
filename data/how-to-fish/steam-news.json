@@ -2,13 +2,22 @@
   "appId": "4001890",
   "items": [
     {
-      "gid": "1849827110443520",
-      "title": "How to Fish in The 2026 Steam Awards? 🥹",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110443520",
+      "gid": "1852363463733796",
+      "title": "38% Sale! Sound Track! Vinyl Figure! Ultimate Friendslop Bundle!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733796",
       "author": "contact",
       "feedLabel": "Community Announcements",
-      "date": "2026-11-23T19:43:28.000Z",
-      "excerpt": "Helo 👋If you want, you can now vote for How to Fish to be nominated to The 2026 Steam Awards 😳Best,Carl-Vilhelm & Melvin"
+      "date": "2026-12-17T21:07:07.000Z",
+      "excerpt": "Helo 👋First off, thanks to all your votes we've been confirmed as one of the finalists in The Steam Awards 2026! THANK YOU ALL SO MUCH! If you want to see us win you can vote for How to Fish in the category Better With Friends! ❤️We know you're all waiting for the update, but while we're working on it we have some other stuff to announce. Here's what we're doing!We're having a 38% discount on How to Fish all the way until January 4th! So if you've been waiting for the sale to get some friends t"
+    },
+    {
+      "gid": "1852363463731620",
+      "title": "How to Fish as 2026 Steam Awards finalist!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731620",
+      "author": "contact",
+      "feedLabel": "Community Announcements",
+      "date": "2026-12-17T18:01:27.000Z",
+      "excerpt": "Helo 👋Thank you all for nominating How to Fish in The 2026 Steam Awards! We've been confirmed as one of the finalists in the category \"Better With Friends\"!If you want to see us win the category you can vote again now!Still working on the content update, stay tuned : )Best,Carl-Vilhelm & Melvin"
     },
     {
       "gid": "1846018067940924",
@@ -171,16 +180,7 @@
       "feedLabel": "GamingOnLinux",
       "date": "2026-08-24T10:01:53.000Z",
       "excerpt": "How to Fish is another sudden indie sensation that released recently on Steam, bringing friends together to do some completely ridiculous fishing. Read the full article here: https://www.gamingonlinux.com/2026/08/how-to-fish-is-another-brilliantly-funny-online-co-op-game/"
-    },
-    {
-      "gid": "1841579228674959",
-      "title": "PATCH 1.0.8",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1841579228674959",
-      "author": "contact",
-      "feedLabel": "Community Announcements",
-      "date": "2026-08-24T09:17:47.000Z",
-      "excerpt": "Hello!Tiny bugfix patch. More to come this weekFixesShould now display playstation controller glyphs correctlyAlso linked fire sizzling sound to FX volume slider so it actually changes when changing FX volume//Carl-Vilhelm & Melvin"
     }
   ],
-  "fetchedAt": "2026-11-25T08:39:32.651Z"
+  "fetchedAt": "2026-12-19T05:17:04.451Z"
 }

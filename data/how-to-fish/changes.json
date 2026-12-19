@@ -1,10 +1,17 @@
 {
-  "ranAt": "2026-12-13T13:31:05.824Z",
+  "ranAt": "2026-12-19T05:17:04.451Z",
   "changes": [
     {
       "game": "how-to-fish",
-      "source": "steam-game",
-      "reason": "Steam store details changed"
+      "source": "steam-news",
+      "reason": "Steam news or announcements changed",
+      "entries": [
+        "38% Sale! Sound Track! Vinyl Figure! Ultimate Friendslop Bundle! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733796",
+        "How to Fish as 2026 Steam Awards finalist! https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731620",
+        "How to Fish продалась тиражом в 10 миллионов копий - рыболовный шутер готовится к выходу на консолях https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1846018067940924",
+        "10 MILLION FISHERMEN WITHIN 2 MONTHS https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846018067940683",
+        "HOW TO FISH DRIP GAR + FISHERMAN PLUSH https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656378133"
+      ]
     }
   ]
 }
